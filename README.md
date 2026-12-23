@@ -10,8 +10,11 @@ A small, original Amazon-style storefront demo built with React and Vite. It is 
 - Cart saved in browser localStorage
 - Demo checkout button (does not process payments)
 
-## Not included
-This starter does **not** include Firebase, Firestore, Firebase Authentication, Stripe, real orders, or a payment backend. Do not list those features on a resume unless you implement and test them yourself.
+## Current Limitations
+- Checkout is for demonstration purposes only.
+- No real payment gateway is integrated.
+- Firebase authentication and database integration are not implemented.
+- Real order processing is not supported.
 
 ## Requirements
 - Node.js 20.19+ or 22.12+
@@ -37,13 +40,3 @@ npm run build
 npm run preview
 ```
 
-## Suggested learning order
-1. `src/data.js` – product data
-2. `src/components/ProductCard.jsx` – reusable product card
-3. `src/pages/Home.jsx` – listing, search and filters
-4. `src/context/CartContext.jsx` – Context API and cart state
-5. `src/pages/Cart.jsx` – quantity updates and subtotal
-6. `src/App.jsx` and `src/main.jsx` – routing and app setup
-
-## Resume guidance
-Use this as a **personal learning project** after you have run it, understood it, and made your own changes. Be clear that it is an Amazon-inspired demo and do not claim payment processing, cloud functions, authentication, or database integration because those are not implemented here.
